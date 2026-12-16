@@ -1,0 +1,27 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore all cached LiDAR DEMs, aerial rasters, tiles, contact sheets, and raw OSM dumps by default
+data/*
+
+# Allow only the final browser-ready interactive map pages and their minimal runtime assets
+!data/lookout_mtn_zone/
+data/lookout_mtn_zone/*
+!data/lookout_mtn_zone/lookout_mtn_profiles.html
+!data/lookout_mtn_zone/lookout_mtn_zone.gpx
+!data/lookout_mtn_zone/wa_dnr_hillshade.png
+
+!data/anderson_sw_descent/
+data/anderson_sw_descent/*
+!data/anderson_sw_descent/anderson_full_loop.html
+!data/anderson_sw_descent/anderson_full_loop.gpx
+!data/anderson_sw_descent/wa_dnr_hillshade.png

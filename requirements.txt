@@ -1,0 +1,6 @@
+numpy>=2.0
+pillow>=10.0
+requests>=2.31
+tifffile>=2024.1
+# Optional for standalone --analyze-sdk mode:
+# google-antigravity

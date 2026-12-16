@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Trail Finder — Bellingham / Whatcom 1m LiDAR MTB Maps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0d1117; color: #e6edf3; padding: 24px 16px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { margin: 0 0 6px 0; font-size: 22px; color: #f0f6fc; }
+  .sub { color: #8b949e; font-size: 13.5px; margin-bottom: 22px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 16px 18px; margin-bottom: 14px; }
+  .card h2 { margin: 0 0 6px 0; font-size: 16px; color: #f0f6fc; }
+  .card p { margin: 0 0 12px 0; font-size: 13px; color: #9ca3af; line-height: 1.5; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  a.btn { display: inline-block; padding: 8px 14px; border-radius: 7px; font-size: 13px; font-weight: 600; text-decoration: none; }
+  a.primary { background: #1f6feb; color: #fff; }
+  a.primary:hover { background: #388bfd; }
+  a.secondary { background: #21262d; color: #c9d1d9; border: 1px solid #30363d; }
+  a.secondary:hover { background: #30363d; }
+  .note { margin-top: 22px; font-size: 12px; color: #8b949e; border-top: 1px solid #21262d; padding-top: 14px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Trail Finder — 1m LiDAR MTB Maps</h1>
+  <div class="sub">Interactive gradient-highlighted trail maps &amp; climb planners built from USGS 3DEP 1m bare-earth LiDAR, WA DNR hillshade, and OpenStreetMap.</div>
+
+  <div class="card">
+    <h2>Lookout Mountain Zone — Gradient Map &amp; Climb Planner</h2>
+    <p>191 profiled trails &amp; forest roads (classified as Road, Climbing/2-Way, or Downhill) with segment-by-segment 1m LiDAR grade coloring, live mobile GPS tracking, scrubbable elevation profiles, and climb routes from Service Road #5251282.</p>
+    <div class="actions">
+      <a class="btn primary" href="data/lookout_mtn_zone/lookout_mtn_profiles.html">Open Interactive Map</a>
+      <a class="btn secondary" href="data/lookout_mtn_zone/lookout_mtn_zone.gpx" download>⬇ Download GPX</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Anderson Mountain Full Loop — 1m LiDAR Route Map</h2>
+    <p>Interactive summit &amp; grand tour loops from Alger Mountain Rd Gate with gradient-colored singletrack, gravel climb segments, and a scrubbable 1m LiDAR elevation profile.</p>
+    <div class="actions">
+      <a class="btn primary" href="data/anderson_sw_descent/anderson_full_loop.html">Open Interactive Map</a>
+      <a class="btn secondary" href="data/anderson_sw_descent/anderson_full_loop.gpx" download>⬇ Download GPX</a>
+    </div>
+  </div>
+
+  <div class="note">
+    Tip: Serve over HTTPS (e.g., GitHub Pages or Tailscale Serve) to enable live phone GPS location tracking on the trail.
+  </div>
+</div>
+</body>
+</html>
